@@ -1,0 +1,1492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  // Force-load at the top: defeat browser scroll restoration + smooth-scroll on initial render
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0F2A44" />
+<title>Tom Karsten Construction — Woodstock Remodeling, Roofing & Storm Damage | McHenry · Lake · Cook County</title>
+<meta name="description" content="Tom Karsten Construction has been remodeling kitchens, baths and basements and protecting roofs across McHenry, Lake and Cook Counties since 1993. Licensed, insured, bonded. Free estimates. (815) 482-1271." />
+<link rel="canonical" href="https://karstenconstruction.com/" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Tom Karsten Construction — Built right, the first time." />
+<meta property="og:description" content="Woodstock-area contractor serving McHenry, Lake & Cook Counties since 1993. Remodeling, roofing, siding, gutters. Licensed · Insured · Bonded · BBB Member." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://karstenconstruction.com/" />
+<meta property="og:image" content="home.jpeg" />
+
+<!-- Local Business schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "Tom Karsten Construction Inc",
+  "image": "home.jpeg",
+  "logo": "logo.png",
+  "url": "https://karstenconstruction.com/",
+  "telephone": "+1-815-482-1271",
+  "priceRange": "$$",
+  "founder": "Tom Karsten",
+  "foundingDate": "1993",
+  "slogan": "Built right, the first time.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "445 Barbara Ct",
+    "addressLocality": "Marengo",
+    "addressRegion": "IL",
+    "postalCode": "60152",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {"@type":"AdministrativeArea","name":"McHenry County, IL"},
+    {"@type":"AdministrativeArea","name":"Lake County, IL"},
+    {"@type":"AdministrativeArea","name":"Cook County, IL"}
+  ],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "07:00",
+    "closes": "18:00"
+  },{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": "Saturday",
+    "opens": "08:00",
+    "closes": "14:00"
+  }],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Construction Services",
+    "itemListElement": [
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Kitchen Remodeling"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bathroom Remodeling"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Basement Finishing"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Roofing"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Gutters"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Siding"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Soffit & Fascia"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Storm Damage & Insurance Claims"}}
+    ]
+  }
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:        '#0F2A44',
+          ink2:       '#1E40AF',
+          ember:      '#3F4F3F',
+          ember2:     '#2F3C30',
+          cream:      '#FAF7F2',
+          paper:      '#FFFFFF',
+          fg:         '#0F172A',
+          mute:       '#E9EEF5',
+          line:       '#CBD5E1',
+          line2:      '#E2E8F0',
+          ok:         '#15803D',
+          star:       '#F59E0B',
+        },
+        fontFamily: {
+          display:  ['"Open Sans"', 'system-ui', 'sans-serif'],
+          sans:     ['Inter', 'system-ui', 'sans-serif'],
+          mono:     ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+        },
+        boxShadow: {
+          card:    '0 1px 2px rgba(15,42,68,.06), 0 6px 18px -8px rgba(15,42,68,.10)',
+          cardHi:  '0 4px 8px rgba(15,42,68,.08), 0 16px 32px -12px rgba(15,42,68,.18)',
+          ring:    '0 0 0 3px rgba(63,79,63,.35)',
+        },
+        borderRadius: { '4xl': '2rem' },
+      },
+    },
+  };
+</script>
+
+<!-- Lucide icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+<style>
+  :root {
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bot: env(safe-area-inset-bottom, 0px);
+  }
+  html { scroll-behavior: smooth; }
+  body { font-feature-settings: "ss01","cv11"; }
+
+  .h-display { font-family: 'Open Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.015em; line-height: 1.05; }
+  .label { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: #475569; }
+  .brand-display { font-family: 'Open Sans', system-ui, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: -0.005em; line-height: 1; }
+  .brand-tag { font-family: 'Open Sans', system-ui, sans-serif; font-weight: 400; font-style: italic; }
+
+  .dropcap > p:first-of-type::first-letter {
+    font-family: 'Open Sans', system-ui, sans-serif;
+    font-weight: 800;
+    float: left;
+    font-size: 4.5rem;
+    line-height: 0.85;
+    padding: 6px 10px 0 0;
+    color: #0F2A44;
+  }
+
+  .paper-noise {
+    background-image:
+      radial-gradient(rgba(15,42,68,0.05) 1px, transparent 1px),
+      radial-gradient(rgba(15,42,68,0.03) 1px, transparent 1px);
+    background-size: 22px 22px, 11px 11px;
+    background-position: 0 0, 11px 11px;
+  }
+
+  @keyframes kenburns { from { transform: scale(1.05) translate(0,0); } to { transform: scale(1.12) translate(-1%, -1%); } }
+  .kenburns { animation: kenburns 18s ease-in-out infinite alternate; }
+
+  .ba { position: relative; user-select: none; touch-action: pan-y; }
+  .ba .after { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 0 0 50%); }
+  .ba .handle { position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; background: #FAF7F2; transform: translateX(-1px); box-shadow: 0 0 0 1px rgba(15,42,68,.3); }
+  .ba .knob { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 9999px; background: #FAF7F2; box-shadow: 0 6px 18px rgba(0,0,0,.25); display: grid; place-items: center; color: #0F2A44; cursor: ew-resize; }
+  .ba .tag { position: absolute; top: 12px; padding: 4px 10px; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; background: rgba(15,42,68,.85); color: #FAF7F2; }
+
+  [id^="section-"], [id^="guide-"], #quote, #services, #projects, #guide, #about, #contact, #faq { scroll-margin-top: 96px; }
+
+  :focus-visible { outline: 3px solid #3F4F3F; outline-offset: 2px; border-radius: 6px; }
+
+  .pressable { transition: transform 180ms ease, box-shadow 200ms ease; }
+  .pressable:active { transform: scale(0.985); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .kenburns { animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  @media print {
+    .no-print { display: none !important; }
+    body { background: white; color: black; }
+  }
+
+  @keyframes chatIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  .chat-in { animation: chatIn 220ms ease-out both; }
+
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee-track { animation: marquee 40s linear infinite; }
+
+  .pb-safe { padding-bottom: max(12px, var(--safe-bot)); }
+
+  .swash { background: linear-gradient(115deg, #5C3E0F 0%, #9F7826 22%, #D4B257 48%, #F5DA6E 52%, #D4B257 58%, #9F7826 80%, #5C3E0F 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+</style>
+</head>
+<body class="bg-cream text-fg font-sans antialiased">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-ink focus:text-cream focus:px-4 focus:py-2 focus:rounded-lg">Skip to main content</a>
+
+<!-- =============== ANNOUNCEMENT BAR =============== -->
+<div id="announce" class="no-print bg-ink text-cream text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex items-center gap-3">
+    <span class="hidden sm:inline-flex items-center gap-2 px-2 py-0.5 rounded-full bg-ember/15 text-ember font-mono text-[11px] uppercase tracking-widest">
+      <i data-lucide="cloud-lightning" class="w-3.5 h-3.5"></i> Storm Season
+    </span>
+    <p class="flex-1 leading-snug">Hail or wind damage? We handle the insurance claim from estimate to roof — call <a class="underline underline-offset-2 font-medium" href="tel:+18154821271">(815) 482-1271</a>.</p>
+    <button id="announceClose" aria-label="Dismiss announcement" class="p-1 rounded hover:bg-white/10">
+      <i data-lucide="x" class="w-4 h-4"></i>
+    </button>
+  </div>
+</div>
+
+<!-- =============== HEADER =============== -->
+<header class="no-print sticky top-0 z-40 bg-cream/85 backdrop-blur border-b border-line2">
+  <div class="max-w-7xl mx-auto px-4 h-16 flex items-center gap-4">
+    <a href="#top" class="flex items-center gap-3 group min-w-0">
+      <img src="logo.png" alt="Tom Karsten Construction, Inc. — Building with integrity" class="h-12 w-12 sm:h-14 sm:w-14 object-contain flex-shrink-0" />
+      <span class="brand-tag text-slate-600 text-[12px] sm:text-[13px] hidden sm:inline whitespace-nowrap">Building with integrity!</span>
+    </a>
+
+    <nav class="ml-auto hidden lg:flex items-center gap-1 text-[15px]">
+      <a class="nav-link" href="#top">Home</a>
+      <div class="relative group">
+        <button class="nav-link inline-flex items-center gap-1" aria-haspopup="true">Services <i data-lucide="chevron-down" class="w-4 h-4"></i></button>
+        <div class="absolute left-0 top-full pt-2 invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition">
+          <div class="w-[560px] grid grid-cols-2 gap-1 p-3 bg-paper border border-line2 rounded-2xl shadow-cardHi">
+            <a class="menu-card" href="#svc-kitchen"><i data-lucide="utensils-crossed"></i><div><b>Kitchen Remodeling</b><span>Full design + build</span></div></a>
+            <a class="menu-card" href="#svc-bath"><i data-lucide="bath"></i><div><b>Bathroom Remodeling</b><span>Tile, plumbing, vanities</span></div></a>
+            <a class="menu-card" href="#svc-basement"><i data-lucide="house-plug"></i><div><b>Basement Finishing</b><span>Egress, framing, finish</span></div></a>
+            <a class="menu-card" href="#svc-storm"><i data-lucide="cloud-lightning"></i><div><b>Storm / Insurance</b><span>Claim handling</span></div></a>
+            <a class="menu-card" href="#svc-roof"><i data-lucide="home"></i><div><b>Roofing</b><span>Shingle &amp; metal</span></div></a>
+            <a class="menu-card" href="#svc-gutter"><i data-lucide="droplets"></i><div><b>Gutters</b><span>Seamless, guards</span></div></a>
+            <a class="menu-card" href="#svc-siding"><i data-lucide="rectangle-vertical"></i><div><b>Siding</b><span>Vinyl, fiber cement</span></div></a>
+            <a class="menu-card" href="#svc-soffit"><i data-lucide="frame"></i><div><b>Soffit &amp; Fascia</b><span>Aluminum &amp; vented</span></div></a>
+          </div>
+        </div>
+      </div>
+      <a class="nav-link" href="#projects">Projects</a>
+      <div class="relative group">
+        <button class="nav-link inline-flex items-center gap-1" aria-haspopup="true">Guide <i data-lucide="chevron-down" class="w-4 h-4"></i></button>
+        <div class="absolute left-0 top-full pt-2 invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition">
+          <div class="w-[280px] p-2 bg-paper border border-line2 rounded-2xl shadow-cardHi">
+            <a class="menu-card" href="guide.html"><i data-lucide="book-open"></i><div><b>All Guides</b><span>Articles, blogs, DIY</span></div></a>
+            <a class="menu-card" href="guide.html#guide-roof"><i data-lucide="home"></i><div><b>Roofing</b><span>Repair &amp; replace</span></div></a>
+            <a class="menu-card" href="guide.html#guide-kitchen"><i data-lucide="utensils-crossed"></i><div><b>Kitchen</b><span>Plan &amp; budget</span></div></a>
+            <a class="menu-card" href="guide.html#guide-bath"><i data-lucide="bath"></i><div><b>Bath</b><span>Tile &amp; fixtures</span></div></a>
+            <a class="menu-card" href="guide.html#guide-diy"><i data-lucide="wrench"></i><div><b>Seasonal &amp; DIY</b><span>Maintenance</span></div></a>
+          </div>
+        </div>
+      </div>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+
+    <div class="ml-auto lg:ml-0 flex items-center gap-2">
+      <a href="tel:+18154821271" class="hidden md:inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-line text-ink hover:bg-mute font-medium">
+        <i data-lucide="phone" class="w-4 h-4"></i> (815) 482-1271
+      </a>
+      <a href="#quote" class="inline-flex items-center gap-2 bg-ember hover:bg-ember2 text-white px-4 py-2.5 rounded-xl font-semibold shadow-card pressable">
+        Get Free Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+      <button id="menuBtn" class="lg:hidden inline-grid place-items-center w-11 h-11 rounded-xl border border-line" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="lg:hidden hidden border-t border-line2 bg-cream">
+    <nav class="px-4 py-3 grid gap-1 text-base">
+      <a class="m-link" href="#top">Home</a>
+      <details class="rounded-xl">
+        <summary class="m-link cursor-pointer">Services</summary>
+        <div class="pl-3 grid gap-1">
+          <a class="m-sub" href="#svc-kitchen">Kitchen Remodeling</a>
+          <a class="m-sub" href="#svc-bath">Bathroom Remodeling</a>
+          <a class="m-sub" href="#svc-basement">Basement Finishing</a>
+          <a class="m-sub" href="#svc-roof">Roofing</a>
+          <a class="m-sub" href="#svc-gutter">Gutters</a>
+          <a class="m-sub" href="#svc-siding">Siding</a>
+          <a class="m-sub" href="#svc-soffit">Soffit &amp; Fascia</a>
+          <a class="m-sub" href="#svc-storm">Storm / Insurance Claims</a>
+        </div>
+      </details>
+      <a class="m-link" href="#projects">Projects</a>
+      <details class="rounded-xl">
+        <summary class="m-link cursor-pointer">Guide</summary>
+        <div class="pl-3 grid gap-1">
+          <a class="m-sub" href="guide.html">All Guides</a>
+          <a class="m-sub" href="guide.html#guide-roof">Roofing</a>
+          <a class="m-sub" href="guide.html#guide-kitchen">Kitchen</a>
+          <a class="m-sub" href="guide.html#guide-bath">Bath</a>
+          <a class="m-sub" href="guide.html#guide-diy">Seasonal &amp; DIY</a>
+        </div>
+      </details>
+      <a class="m-link" href="#about">About</a>
+      <a class="m-link" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .nav-link { padding: 0.5rem 0.75rem; border-radius: 0.5rem; color: #0F2A44; }
+  .nav-link:hover { background: #E9EEF5; }
+  .menu-card { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; }
+  .menu-card:hover { background: #FAF7F2; }
+  .menu-card svg { width: 18px; height: 18px; color: #3F4F3F; margin-top: 2px; flex-shrink: 0; }
+  .menu-card b { display:block; color:#0F2A44; font-weight: 600; font-size: 14px; }
+  .menu-card span { display:block; color:#475569; font-size: 12px; margin-top: 2px; }
+  .m-link { padding: 12px; border-radius: 12px; color: #0F2A44; font-weight: 500; }
+  .m-link:hover { background: #E9EEF5; }
+  .m-sub { padding: 10px 12px; border-radius: 10px; color: #334155; font-size: 14px; }
+  .m-sub:hover { background: #E9EEF5; }
+</style>
+
+<main id="main">
+
+<!-- =============== HERO =============== -->
+<section id="top" class="relative overflow-hidden">
+  <div class="absolute inset-0 -z-10">
+    <img class="kenburns w-full h-full object-cover object-center" src="home.jpeg" alt="" loading="eager" />
+    <div class="absolute inset-0 bg-gradient-to-r from-cream via-cream/90 to-cream/40"></div>
+    <div class="absolute inset-0 paper-noise opacity-50"></div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 pt-12 pb-16 lg:pt-20 lg:pb-28 grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-7">
+      <p class="label inline-flex items-center gap-2 mb-5">
+        <span class="w-2 h-2 rounded-full bg-ember"></span> Family-owned in McHenry County · Since 1993
+      </p>
+      <h1 class="h-display text-[42px] sm:text-[56px] lg:text-[68px]">
+        Built right, the first time —<br/>by your <span class="swash">McHenry County</span> neighbors.
+      </h1>
+      <p class="mt-6 text-lg text-slate-700 max-w-xl">
+        Three decades remodeling kitchens, baths and basements — and protecting roofs through every northern-Illinois winter. Serving McHenry, Lake &amp; Cook Counties.
+      </p>
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a href="#quote" class="inline-flex items-center gap-2 bg-ember hover:bg-ember2 text-white px-6 py-3.5 rounded-xl font-semibold shadow-card pressable">
+          Get a free quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="tel:+18154821271" class="inline-flex items-center gap-2 bg-paper border border-line text-ink px-5 py-3.5 rounded-xl font-semibold hover:bg-mute pressable">
+          <i data-lucide="phone" class="w-4 h-4 text-ember"></i> (815) 482-1271
+        </a>
+        <span class="inline-flex items-center gap-1 text-sm text-slate-600 pl-1">
+          <i data-lucide="clock" class="w-4 h-4"></i> Most quotes returned same day
+        </span>
+      </div>
+
+      <ul class="mt-10 grid grid-cols-2 sm:grid-cols-3 gap-3 max-w-2xl">
+        <li class="badge"><i data-lucide="shield-check"></i> BBB Member since '93</li>
+        <li class="badge"><i data-lucide="badge-check"></i> Licensed · Insured · Bonded</li>
+        <li class="badge"><i data-lucide="hard-hat"></i> 30+ Years building</li>
+        <li class="badge"><i data-lucide="map-pin"></i> 3-County local</li>
+        <li class="badge"><i data-lucide="file-check"></i> Free written estimates</li>
+        <li class="badge"><i data-lucide="cloud-lightning"></i> Insurance claim specialists</li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-5 relative">
+      <div class="relative aspect-[4/5] max-w-md mx-auto">
+        <div class="absolute inset-0 translate-x-6 translate-y-6 rounded-3xl bg-ink/95 text-cream p-6 shadow-cardHi overflow-hidden">
+          <p class="label !text-cream/70">This week in Woodstock</p>
+          <p class="font-display text-3xl mt-2 leading-tight">3 kitchens · 2 roofs · 1 basement finish</p>
+          <div class="absolute bottom-5 left-6 right-6 flex items-center justify-between">
+            <span class="text-xs font-mono text-cream/70">Jobs in flight</span>
+            <span class="inline-flex items-center gap-1 text-xs"><span class="w-2 h-2 rounded-full bg-ember animate-pulse"></span> Live crew board</span>
+          </div>
+        </div>
+        <div class="absolute inset-0 -translate-x-2 -translate-y-2 rounded-3xl overflow-hidden shadow-cardHi border-4 border-cream">
+          <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=70" alt="Finished kitchen remodel with white shaker cabinets and quartz counters" class="w-full h-full object-cover" />
+          <div class="absolute left-4 bottom-4 right-4 bg-cream/95 backdrop-blur rounded-2xl p-4">
+            <div class="flex items-center justify-between">
+              <p class="label">Recent · Crystal Lake</p>
+              <span class="text-xs px-2 py-0.5 bg-ok/10 text-ok rounded-full font-medium">On time</span>
+            </div>
+            <p class="font-display text-xl mt-1">Shaker kitchen, 4-week build</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; background: rgba(255,255,255,.7); border: 1px solid #E2E8F0; border-radius: 12px; color: #0F2A44; font-size: 13px; font-weight: 500; }
+  .badge svg { width: 16px; height: 16px; color: #3F4F3F; flex-shrink: 0; }
+</style>
+
+<!-- =============== STAT BAND =============== -->
+<section aria-label="By the numbers" class="border-y border-line2 bg-paper">
+  <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-2 lg:grid-cols-4 gap-y-8 gap-x-6">
+    <div>
+      <p class="h-display text-5xl text-ink"><span data-count="30">0</span>+</p>
+      <p class="label mt-1">Years building</p>
+    </div>
+    <div>
+      <p class="h-display text-5xl text-ink"><span data-count="1000">0</span>+</p>
+      <p class="label mt-1">Homes improved</p>
+    </div>
+    <div>
+      <p class="h-display text-5xl text-ink"><span data-count="3">0</span></p>
+      <p class="label mt-1">Counties served</p>
+    </div>
+    <div>
+      <p class="h-display text-5xl text-ink">1993</p>
+      <p class="label mt-1">BBB member since</p>
+    </div>
+  </div>
+</section>
+
+<!-- =============== SERVICES =============== -->
+<section id="services" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex items-end justify-between flex-wrap gap-6 mb-12">
+      <div>
+        <p class="label">What we build</p>
+        <h2 class="h-display text-4xl lg:text-5xl mt-2 max-w-2xl">From the studs to the shingles, we own the whole job.</h2>
+      </div>
+      <a href="#quote" class="text-ink font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">Get scoped <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <a id="svc-kitchen" class="svc-card" href="#quote">
+        <i data-lucide="utensils-crossed"></i>
+        <h3>Kitchen Remodeling</h3>
+        <p>Cabinets, counters, tile, lighting and layout — one crew, one timeline.</p>
+        <span class="svc-tag">Interior</span>
+      </a>
+      <a id="svc-bath" class="svc-card" href="#quote">
+        <i data-lucide="bath"></i>
+        <h3>Bathroom Remodeling</h3>
+        <p>Walk-in showers, soaking tubs, custom tile, vanities and fixtures.</p>
+        <span class="svc-tag">Interior</span>
+      </a>
+      <a id="svc-basement" class="svc-card" href="#quote">
+        <i data-lucide="house-plug"></i>
+        <h3>Basement Finishing</h3>
+        <p>Egress, framing, electrical, drywall and finish — code-clean and dry.</p>
+        <span class="svc-tag">Interior</span>
+      </a>
+      <a id="svc-storm" class="svc-card" href="#quote">
+        <i data-lucide="cloud-lightning"></i>
+        <h3>Storm Damage / Insurance</h3>
+        <p>Hail and wind specialists — we work the claim with your insurer.</p>
+        <span class="svc-tag !bg-ember/10 !text-ember">Insurance</span>
+      </a>
+      <a id="svc-roof" class="svc-card" href="#quote">
+        <i data-lucide="home"></i>
+        <h3>Roofing</h3>
+        <p>Asphalt shingle and metal roofs, tear-offs, decking and ventilation.</p>
+        <span class="svc-tag !bg-ink/10 !text-ink">Exterior</span>
+      </a>
+      <a id="svc-gutter" class="svc-card" href="#quote">
+        <i data-lucide="droplets"></i>
+        <h3>Gutters</h3>
+        <p>Seamless 5" and 6" gutters, downspouts and leaf protection.</p>
+        <span class="svc-tag !bg-ink/10 !text-ink">Exterior</span>
+      </a>
+      <a id="svc-siding" class="svc-card" href="#quote">
+        <i data-lucide="rectangle-vertical"></i>
+        <h3>Siding</h3>
+        <p>Vinyl and fiber-cement, full wraps and matched repairs.</p>
+        <span class="svc-tag !bg-ink/10 !text-ink">Exterior</span>
+      </a>
+      <a id="svc-soffit" class="svc-card" href="#quote">
+        <i data-lucide="frame"></i>
+        <h3>Soffit &amp; Fascia</h3>
+        <p>Aluminum, vented soffits and fascia — keep your attic breathing.</p>
+        <span class="svc-tag !bg-ink/10 !text-ink">Exterior</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .svc-card { position: relative; display: block; padding: 22px; border-radius: 20px; background: white; border: 1px solid #E2E8F0; box-shadow: 0 1px 2px rgba(15,42,68,.04); transition: transform 180ms ease, box-shadow 200ms ease, border-color 200ms ease; }
+  .svc-card:hover { transform: translateY(-3px); box-shadow: 0 4px 8px rgba(15,42,68,.08), 0 16px 32px -12px rgba(15,42,68,.18); border-color: #CBD5E1; }
+  .svc-card:active { transform: translateY(-1px) scale(0.985); }
+  .svc-card > svg { width: 28px; height: 28px; color: #3F4F3F; }
+  .svc-card h3 { font-family: 'Open Sans', system-ui, sans-serif; font-weight: 700; color: #0F2A44; font-size: 20px; margin-top: 14px; letter-spacing: -.01em; }
+  .svc-card p { margin-top: 6px; color: #475569; font-size: 14px; line-height: 1.55; }
+  .svc-tag { display: inline-block; margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; padding: 4px 8px; border-radius: 999px; background: #F1F5F9; color: #475569; }
+</style>
+
+<!-- =============== BEFORE / AFTER =============== -->
+<section class="py-20 lg:py-28 bg-ink text-cream relative overflow-hidden">
+  <div class="absolute inset-0 paper-noise opacity-30"></div>
+  <div class="max-w-7xl mx-auto px-4 relative">
+    <div class="flex items-end justify-between flex-wrap gap-6 mb-10">
+      <div>
+        <p class="label !text-cream/70">Before &amp; After</p>
+        <h2 class="h-display text-4xl lg:text-5xl mt-2 text-cream max-w-2xl">The honest measure of a contractor.</h2>
+      </div>
+      <div class="flex items-center gap-2" role="tablist" aria-label="Project examples">
+        <button class="ba-tab" data-ba="0" aria-selected="true">Kitchen</button>
+        <button class="ba-tab" data-ba="1">Bath</button>
+        <button class="ba-tab" data-ba="2">Roof</button>
+      </div>
+    </div>
+
+    <div class="rounded-3xl overflow-hidden border border-white/10 shadow-cardHi">
+      <div id="baStage" class="ba aspect-[16/9] bg-black">
+        <img id="baBefore" class="absolute inset-0 w-full h-full object-cover" alt="Before remodeling" />
+        <div class="after">
+          <img id="baAfter" class="w-full h-full object-cover" alt="After remodeling" />
+        </div>
+        <span class="tag left-3">Before</span>
+        <span class="tag right-3" style="left:auto">After</span>
+        <div class="handle">
+          <div class="knob" role="slider" aria-label="Reveal before/after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+            <i data-lucide="move-horizontal" class="w-5 h-5"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-6 grid sm:grid-cols-3 gap-4 text-cream/85 text-sm">
+      <div class="flex items-start gap-3"><i data-lucide="ruler" class="w-5 h-5 text-ember mt-0.5"></i> Full demo &amp; rebuild · plan to dust-cleared in 4–6 weeks</div>
+      <div class="flex items-start gap-3"><i data-lucide="shield-check" class="w-5 h-5 text-ember mt-0.5"></i> Same crew, start to finish — no subs you didn't meet</div>
+      <div class="flex items-start gap-3"><i data-lucide="calendar-check-2" class="w-5 h-5 text-ember mt-0.5"></i> Written timeline you can hold us to</div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ba-tab { padding: 8px 14px; border-radius: 9999px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #FAF7F2; border: 1px solid rgba(250,247,242,.2); }
+  .ba-tab[aria-selected="true"] { background: #3F4F3F; border-color: #3F4F3F; }
+</style>
+
+<!-- =============== WHY KARSTEN =============== -->
+<section id="about" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-5">
+      <p class="label">Why Karsten</p>
+      <h2 class="h-display text-4xl lg:text-5xl mt-2">Thirty years on the same trucks, in the same towns.</h2>
+      <p class="mt-5 text-slate-700 leading-relaxed">Tom started Karsten Construction in 1993 with a simple promise: show up when we said we would, finish what we started, and stand behind the work. Three decades and a thousand homes later — across Woodstock, Crystal Lake, McHenry, Barrington and beyond — we still answer the phone ourselves.</p>
+      <div class="mt-7 flex flex-wrap items-center gap-3">
+        <a href="#quote" class="inline-flex items-center gap-2 bg-ink text-cream px-5 py-3 rounded-xl font-semibold hover:bg-ink/90 pressable">Start a project <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        <a href="tel:+18154821271" class="inline-flex items-center gap-2 text-ink font-semibold hover:underline">Talk to Tom directly</a>
+      </div>
+    </div>
+    <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+      <div class="why-card">
+        <i data-lucide="badge-check"></i>
+        <h3>Licensed · Insured · Bonded</h3>
+        <p>Full credentials on file. We hand you copies before we hand you an invoice.</p>
+      </div>
+      <div class="why-card">
+        <i data-lucide="file-check"></i>
+        <h3>Free written estimates</h3>
+        <p>Itemized scope, materials, timeline — no pressure, no surprise add-ons.</p>
+      </div>
+      <div class="why-card">
+        <i data-lucide="cloud-lightning"></i>
+        <h3>Insurance claim specialists</h3>
+        <p>Storm hit? We meet your adjuster on the roof and get the claim funded.</p>
+      </div>
+      <div class="why-card">
+        <i data-lucide="users"></i>
+        <h3>Same crew, every day</h3>
+        <p>Our own employees — not a different sub on your driveway each morning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .why-card { padding: 22px; border-radius: 20px; background: white; border: 1px solid #E2E8F0; box-shadow: 0 1px 2px rgba(15,42,68,.04); }
+  .why-card svg { width: 26px; height: 26px; color: #3F4F3F; }
+  .why-card h3 { font-family: 'Open Sans', system-ui, sans-serif; font-weight: 700; color: #0F2A44; font-size: 20px; margin-top: 12px; }
+  .why-card p { margin-top: 6px; color: #475569; font-size: 14px; line-height: 1.55; }
+</style>
+
+<!-- =============== MANUFACTURER MARQUEE =============== -->
+<section aria-label="Materials we install" class="py-12 border-y border-line2 bg-paper overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4">
+    <p class="label text-center mb-5">Manufacturers we install</p>
+    <div class="relative overflow-hidden">
+      <div class="marquee-track flex items-center gap-12 w-max">
+        <!-- TODO: swap text chips for real manufacturer logos with permission -->
+        <span class="logo-chip">GAF</span>
+        <span class="logo-chip">CertainTeed</span>
+        <span class="logo-chip">Owens Corning</span>
+        <span class="logo-chip">James Hardie</span>
+        <span class="logo-chip">Andersen</span>
+        <span class="logo-chip">Pella</span>
+        <span class="logo-chip">LP SmartSide</span>
+        <span class="logo-chip">Mastic</span>
+        <span class="logo-chip">GAF</span>
+        <span class="logo-chip">CertainTeed</span>
+        <span class="logo-chip">Owens Corning</span>
+        <span class="logo-chip">James Hardie</span>
+        <span class="logo-chip">Andersen</span>
+        <span class="logo-chip">Pella</span>
+        <span class="logo-chip">LP SmartSide</span>
+        <span class="logo-chip">Mastic</span>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .logo-chip { font-family: 'Open Sans', system-ui, sans-serif; font-weight: 700; font-size: 22px; color: #64748B; letter-spacing: -.01em; white-space: nowrap; }
+</style>
+
+<!-- =============== PORTFOLIO =============== -->
+<section id="projects" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex items-end justify-between flex-wrap gap-6 mb-10">
+      <div>
+        <p class="label">Recent work</p>
+        <h2 class="h-display text-4xl lg:text-5xl mt-2">A few projects from across the three counties.</h2>
+      </div>
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
+        <button class="chip is-on" data-cat="all">All</button>
+        <button class="chip" data-cat="kitchen">Kitchen</button>
+        <button class="chip" data-cat="bath">Bath</button>
+        <button class="chip" data-cat="basement">Basement</button>
+        <button class="chip" data-cat="roof">Roof</button>
+        <button class="chip" data-cat="siding">Siding</button>
+      </div>
+    </div>
+
+    <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <figure class="p-card" data-cat="kitchen">
+        <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=900&q=70" alt="Crystal Lake kitchen with quartz waterfall island" />
+        <figcaption>
+          <span class="city">Crystal Lake, IL</span>
+          <span class="title">Quartz waterfall &amp; shaker kitchen</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="bath">
+        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=70" alt="Woodstock master bathroom with glass shower and porcelain tile" />
+        <figcaption>
+          <span class="city">Woodstock, IL</span>
+          <span class="title">Glass shower master bath</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="roof">
+        <img src="https://images.unsplash.com/photo-1605276373954-0c4a0dac5b12?auto=format&fit=crop&w=900&q=70" alt="Asphalt shingle roof close-up after hail tear-off and full re-roof in Algonquin" />
+        <figcaption>
+          <span class="city">Algonquin, IL</span>
+          <span class="title">Hail tear-off &amp; full reroof</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="basement">
+        <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=900&q=70" alt="Finished basement family room in Barrington" />
+        <figcaption>
+          <span class="city">Barrington, IL</span>
+          <span class="title">Finished basement &amp; egress</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="siding">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=70" alt="James Hardie fiber cement siding in Huntley" />
+        <figcaption>
+          <span class="city">Huntley, IL</span>
+          <span class="title">Fiber-cement full wrap</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="kitchen">
+        <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=70" alt="Galley kitchen remodel in Marengo" />
+        <figcaption>
+          <span class="city">Marengo, IL</span>
+          <span class="title">Galley kitchen, opened up</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="bath">
+        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=70" alt="Powder bath with floating vanity in Cary" />
+        <figcaption>
+          <span class="city">Cary, IL</span>
+          <span class="title">Powder bath, floating vanity</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="roof">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=70" alt="Modern home with new architectural shingles and ridge vent in Lake Zurich" />
+        <figcaption>
+          <span class="city">Lake Zurich, IL</span>
+          <span class="title">Architectural shingles + ridge vent</span>
+        </figcaption>
+      </figure>
+      <figure class="p-card" data-cat="basement">
+        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=900&q=70" alt="Basement bar and lounge in Inverness" />
+        <figcaption>
+          <span class="city">Inverness, IL</span>
+          <span class="title">Basement bar &amp; lounge</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p class="text-sm text-slate-500 mt-6"><i data-lucide="info" class="w-4 h-4 inline -mt-0.5"></i> Project photos are placeholders for this prototype — drop in real before/after shots before launch.</p>
+  </div>
+</section>
+
+<style>
+  .chip { padding: 8px 12px; border-radius: 9999px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #475569; background: white; border: 1px solid #E2E8F0; }
+  .chip:hover { border-color: #CBD5E1; }
+  .chip.is-on { background: #0F2A44; color: #FAF7F2; border-color: #0F2A44; }
+  .p-card { position: relative; border-radius: 20px; overflow: hidden; background: white; border: 1px solid #E2E8F0; aspect-ratio: 4/5; }
+  .p-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms ease; }
+  .p-card:hover img { transform: scale(1.04); }
+  .p-card figcaption { position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(250,247,242,.95); backdrop-filter: blur(8px); border-radius: 14px; padding: 12px 14px; }
+  .p-card .city { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #475569; }
+  .p-card .title { display: block; font-family: 'Open Sans', system-ui, sans-serif; font-weight: 700; color: #0F2A44; font-size: 17px; margin-top: 2px; }
+  .p-card.hide { display: none; }
+</style>
+
+<!-- =============== TESTIMONIALS =============== -->
+<section class="py-20 lg:py-28 bg-paper border-y border-line2">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="label">In their own words</p>
+      <h2 class="h-display text-4xl lg:text-5xl mt-2">Neighbors who hired us — and would again.</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <article class="t-card">
+        <div class="stars" aria-label="5 stars">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+        </div>
+        <blockquote>"Tom's crew tore off the old roof, replaced rotten decking we didn't even know about, and were tarped up before the rain hit. Honest, on time, on budget."</blockquote>
+        <footer><b>Mara K.</b><span>Woodstock · Roof replacement</span></footer>
+      </article>
+      <article class="t-card">
+        <div class="stars" aria-label="5 stars">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+        </div>
+        <blockquote>"Our kitchen looked like a magazine spread, but the part that won me was the daily clean-up. Three weeks of construction and you couldn't tell at dinner."</blockquote>
+        <footer><b>Dan &amp; Lisa O.</b><span>Crystal Lake · Kitchen remodel</span></footer>
+      </article>
+      <article class="t-card">
+        <div class="stars" aria-label="5 stars">
+          <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+        </div>
+        <blockquote>"Hail wrecked the roof and gutters. Tom met the adjuster, walked the whole roof with him, and our claim got approved without us lifting a finger."</blockquote>
+        <footer><b>Greg R.</b><span>Barrington · Storm / insurance</span></footer>
+      </article>
+    </div>
+    <p class="text-xs text-slate-500 text-center mt-6">Sample testimonials shown for design review. Replace with verified Google / Angi reviews before launch.</p>
+  </div>
+</section>
+
+<style>
+  .t-card { background: white; border: 1px solid #E2E8F0; border-radius: 22px; padding: 22px; box-shadow: 0 1px 2px rgba(15,42,68,.04); }
+  .stars { display: inline-flex; gap: 2px; }
+  .stars svg { width: 18px; height: 18px; color: #F59E0B; fill: #F59E0B; }
+  .t-card blockquote { font-family: 'Open Sans', system-ui, sans-serif; font-size: 19px; line-height: 1.45; color: #0F2A44; margin-top: 12px; }
+  .t-card footer { display: flex; flex-direction: column; margin-top: 16px; padding-top: 14px; border-top: 1px dashed #E2E8F0; }
+  .t-card footer b { color: #0F2A44; font-weight: 600; }
+  .t-card footer span { color: #64748B; font-size: 13px; }
+</style>
+
+<!-- =============== QUOTE FORM =============== -->
+<section id="quote" class="py-20 lg:py-28 bg-paper border-y border-line2 no-print">
+  <div class="max-w-5xl mx-auto px-4 grid lg:grid-cols-12 gap-8 lg:gap-12">
+    <div class="lg:col-span-5">
+      <p class="label">Free quote · No pressure</p>
+      <h2 class="h-display text-4xl lg:text-5xl mt-2">Tell us what you're building.</h2>
+      <p class="mt-4 text-slate-700">Three quick steps. We typically respond same day with next steps and a time to come out and measure.</p>
+      <ul class="mt-6 space-y-3 text-slate-700 text-sm">
+        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-ok mt-0.5"></i> Always free, always in writing</li>
+        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-ok mt-0.5"></i> Same crew quotes, builds, and warranties</li>
+        <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-ok mt-0.5"></i> No high-pressure "today only" pricing</li>
+      </ul>
+      <div class="mt-8 p-5 rounded-2xl bg-cream border border-line2">
+        <p class="label">Prefer to call?</p>
+        <a href="tel:+18154821271" class="mt-2 inline-flex items-center gap-2 text-ink font-display text-2xl"><i data-lucide="phone" class="w-5 h-5 text-ember"></i> (815) 482-1271</a>
+        <p class="text-xs text-slate-500 mt-2">Mon–Fri 7a–6p · Sat 8a–2p</p>
+      </div>
+    </div>
+
+    <form id="quoteForm" class="lg:col-span-7 bg-cream border border-line2 rounded-3xl p-6 lg:p-8" novalidate>
+      <div class="flex items-center gap-3 mb-6" aria-label="Form progress">
+        <span class="step-dot is-on" data-step="1">1</span>
+        <span class="h-px flex-1 bg-line"></span>
+        <span class="step-dot" data-step="2">2</span>
+        <span class="h-px flex-1 bg-line"></span>
+        <span class="step-dot" data-step="3">3</span>
+      </div>
+
+      <div id="formErrors" class="hidden mb-5 p-3 rounded-xl border border-red-200 bg-red-50 text-red-800 text-sm" role="alert" aria-live="assertive"></div>
+
+      <fieldset class="step" data-step="1">
+        <legend class="h-display text-xl text-ink">What can we help with?</legend>
+        <p class="text-sm text-slate-600 mt-1">Pick all that apply.</p>
+        <div class="mt-5 grid sm:grid-cols-2 gap-3">
+          <label class="opt"><input type="checkbox" name="service" value="Kitchen Remodel"><i data-lucide="utensils-crossed"></i><span>Kitchen Remodel</span></label>
+          <label class="opt"><input type="checkbox" name="service" value="Bathroom Remodel"><i data-lucide="bath"></i><span>Bathroom Remodel</span></label>
+          <label class="opt"><input type="checkbox" name="service" value="Basement Finishing"><i data-lucide="house-plug"></i><span>Basement Finishing</span></label>
+          <label class="opt"><input type="checkbox" name="service" value="Roofing"><i data-lucide="home"></i><span>Roofing</span></label>
+          <label class="opt"><input type="checkbox" name="service" value="Gutters"><i data-lucide="droplets"></i><span>Gutters</span></label>
+          <label class="opt"><input type="checkbox" name="service" value="Siding"><i data-lucide="rectangle-vertical"></i><span>Siding</span></label>
+          <label class="opt"><input type="checkbox" name="service" value="Soffit / Fascia"><i data-lucide="frame"></i><span>Soffit / Fascia</span></label>
+          <label class="opt"><input type="checkbox" name="service" value="Storm / Insurance Claim"><i data-lucide="cloud-lightning"></i><span>Storm / Insurance</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step hidden" data-step="2">
+        <legend class="h-display text-xl text-ink">Tell us about the home.</legend>
+        <div class="mt-5 grid sm:grid-cols-2 gap-4">
+          <label class="field">
+            <span>Zip code</span>
+            <input name="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="e.g. 60098" autocomplete="postal-code" required />
+            <small class="hint">McHenry · Lake · Cook counties</small>
+          </label>
+          <label class="field">
+            <span>Year built (approx.)</span>
+            <input name="year" inputmode="numeric" pattern="\d{4}" maxlength="4" placeholder="e.g. 1995" />
+          </label>
+          <label class="field sm:col-span-2">
+            <span>Project budget range <small class="text-slate-400">(optional)</small></span>
+            <select name="budget">
+              <option value="">Not sure yet</option>
+              <option>Under $10k</option>
+              <option>$10k – $25k</option>
+              <option>$25k – $50k</option>
+              <option>$50k – $100k</option>
+              <option>$100k+</option>
+              <option>Insurance claim</option>
+            </select>
+          </label>
+          <label class="field sm:col-span-2">
+            <span>When do you want it done?</span>
+            <select name="timing">
+              <option>ASAP — storm/leak</option>
+              <option>Within 1–3 months</option>
+              <option>3–6 months</option>
+              <option>Planning / 6+ months</option>
+            </select>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step hidden" data-step="3">
+        <legend class="h-display text-xl text-ink">How can we reach you?</legend>
+        <div class="mt-5 grid sm:grid-cols-2 gap-4">
+          <label class="field">
+            <span>Full name</span>
+            <input name="name" autocomplete="name" required />
+          </label>
+          <label class="field">
+            <span>Phone</span>
+            <input name="phone" type="tel" autocomplete="tel" required placeholder="(815) 555-0123" />
+          </label>
+          <label class="field sm:col-span-2">
+            <span>Email</span>
+            <input name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+          </label>
+          <label class="field sm:col-span-2">
+            <span>Anything we should know? <small class="text-slate-400">(optional)</small></span>
+            <textarea name="notes" rows="3" placeholder="Photos welcome — you can text them to us after."></textarea>
+          </label>
+          <fieldset class="sm:col-span-2">
+            <legend class="text-sm text-slate-700 mb-2">Preferred contact</legend>
+            <div class="flex flex-wrap gap-2">
+              <label class="pill"><input type="radio" name="prefer" value="Call" checked><span>Call</span></label>
+              <label class="pill"><input type="radio" name="prefer" value="Text"><span>Text</span></label>
+              <label class="pill"><input type="radio" name="prefer" value="Email"><span>Email</span></label>
+            </div>
+          </fieldset>
+        </div>
+      </fieldset>
+
+      <div id="formDone" class="hidden text-center py-8">
+        <div class="mx-auto w-14 h-14 rounded-full bg-ok/10 grid place-items-center"><i data-lucide="check" class="w-7 h-7 text-ok"></i></div>
+        <h3 class="h-display text-2xl mt-4 text-ink">Got it — we'll be in touch.</h3>
+        <p class="text-slate-600 mt-2">Most quotes go out same day. Storms move first.</p>
+        <p class="text-xs text-slate-500 mt-4">If you don't hear back within 24 hrs, please call <a class="underline" href="tel:+18154821271">(815) 482-1271</a>.</p>
+      </div>
+
+      <div id="formNav" class="mt-8 flex items-center justify-between">
+        <button type="button" id="prevBtn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-line text-ink hover:bg-paper invisible">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> Back
+        </button>
+        <button type="button" id="nextBtn" class="inline-flex items-center gap-2 bg-ember hover:bg-ember2 text-white px-5 py-3 rounded-xl font-semibold shadow-card pressable">
+          Continue <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+  .step-dot { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 9999px; background: white; border: 1px solid #CBD5E1; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #64748B; }
+  .step-dot.is-on { background: #0F2A44; color: #FAF7F2; border-color: #0F2A44; }
+  .step-dot.is-done { background: #15803D; color: #fff; border-color: #15803D; }
+
+  .opt { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: white; border: 1px solid #E2E8F0; border-radius: 14px; cursor: pointer; transition: border-color 150ms ease, background 150ms ease; }
+  .opt:hover { border-color: #CBD5E1; }
+  .opt input { accent-color: #3F4F3F; width: 18px; height: 18px; }
+  .opt svg { width: 18px; height: 18px; color: #3F4F3F; }
+  .opt span { font-weight: 500; color: #0F2A44; font-size: 14px; }
+  .opt:has(input:checked) { border-color: #3F4F3F; background: #FFF7ED; }
+
+  .field { display: block; }
+  .field > span { display: block; font-size: 13px; color: #334155; font-weight: 500; margin-bottom: 6px; }
+  .field input, .field select, .field textarea {
+    width: 100%; padding: 12px 14px; min-height: 48px; border-radius: 12px; background: white; border: 1px solid #CBD5E1; color: #0F172A; font-size: 15px;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: #3F4F3F; box-shadow: 0 0 0 3px rgba(63,79,63,.18); outline: none; }
+  .field .hint { display: block; margin-top: 6px; color: #64748B; font-size: 12px; }
+  .field.has-error input, .field.has-error select, .field.has-error textarea { border-color: #DC2626; }
+  .field.has-error .err { display:block; color:#B91C1C; font-size:12px; margin-top:6px; }
+
+  .pill { position: relative; }
+  .pill input { position: absolute; opacity: 0; inset: 0; }
+  .pill span { display: inline-flex; padding: 8px 14px; border-radius: 9999px; border: 1px solid #CBD5E1; background: white; color: #0F2A44; font-size: 14px; font-weight: 500; }
+  .pill input:checked + span { background: #0F2A44; color: #FAF7F2; border-color: #0F2A44; }
+</style>
+
+<!-- =============== FAQ =============== -->
+<section id="faq" class="py-20 lg:py-28">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <p class="label">Common questions</p>
+      <h2 class="h-display text-4xl lg:text-5xl mt-2">Answers we give every week.</h2>
+    </div>
+    <div class="space-y-3">
+      <details class="faq">
+        <summary>Do you really handle the insurance claim for storm damage?<i data-lucide="plus" class="w-5 h-5"></i></summary>
+        <div class="content">Yes — we meet your insurance adjuster on the roof, document the damage with photos, and submit a written scope that matches what they're paying for. You sign one assignment of benefits and we work the claim from there. There is no extra charge for this; it's part of how we run a storm job.</div>
+      </details>
+      <details class="faq">
+        <summary>How long after I call until you can come measure?<i data-lucide="plus" class="w-5 h-5"></i></summary>
+        <div class="content">Usually within 2–4 business days for remodels. For active leaks or storm damage, same or next day.</div>
+      </details>
+      <details class="faq">
+        <summary>Do you offer financing?<i data-lucide="plus" class="w-5 h-5"></i></summary>
+        <div class="content">We can connect you with third-party home-improvement financing for qualifying projects — typically 6, 12 or 18-month same-as-cash, or longer-term installment plans. Ask your estimator.</div>
+      </details>
+      <details class="faq">
+        <summary>What's your warranty?<i data-lucide="plus" class="w-5 h-5"></i></summary>
+        <div class="content">Workmanship is warrantied for 5 years on remodeling and 10 years on roofing, on top of any manufacturer warranty for the materials (often 25–50 years for shingles). Full warranty terms are in your written estimate.</div>
+      </details>
+      <details class="faq">
+        <summary>Are you really local? Where's your shop?<i data-lucide="plus" class="w-5 h-5"></i></summary>
+        <div class="content">Our shop is at 445 Barbara Ct, Marengo IL — about 12 miles from downtown Woodstock. Our trucks roll out of there every morning into McHenry, Lake and northwest Cook counties.</div>
+      </details>
+      <details class="faq">
+        <summary>What brands do you install?<i data-lucide="plus" class="w-5 h-5"></i></summary>
+        <div class="content">For roofing: GAF, CertainTeed, Owens Corning architectural shingles primarily. Siding: James Hardie, LP SmartSide, Mastic. Windows: Andersen and Pella. We're brand-flexible — if you have a preference, we'll quote it.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<style>
+  .faq { background: white; border: 1px solid #E2E8F0; border-radius: 16px; overflow: hidden; }
+  .faq summary { padding: 18px 20px; cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-family: 'Open Sans', system-ui, sans-serif; font-weight: 700; color: #0F2A44; font-size: 18px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq[open] summary i { transform: rotate(45deg); }
+  .faq summary i { transition: transform 180ms ease; color: #3F4F3F; }
+  .faq .content { padding: 0 20px 20px 20px; color: #334155; line-height: 1.6; }
+</style>
+
+<!-- =============== FOOTER =============== -->
+<section id="contact" class="bg-ink text-cream pt-20 pb-32 lg:pb-20 relative">
+  <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-5">
+      <div class="flex items-center gap-4">
+        <span class="inline-grid place-items-center w-20 h-20 rounded-2xl bg-cream p-1.5 flex-shrink-0">
+          <img src="logo.png" alt="Tom Karsten Construction Inc" class="w-full h-full object-contain" />
+        </span>
+        <div class="leading-tight">
+          <p class="brand-display text-cream text-xl sm:text-2xl">Tom Karsten Construction, Inc.</p>
+          <p class="brand-tag text-cream/70 text-sm">Building with integrity!</p>
+        </div>
+      </div>
+      <p class="mt-5 text-cream/85 max-w-md">Family-owned, McHenry-County-based contractor — serving Woodstock, Crystal Lake, Barrington and every neighbor in between since 1993.</p>
+
+      <div class="mt-6 grid sm:grid-cols-2 gap-3 max-w-md">
+        <a href="tel:+18154821271" class="footer-cta"><i data-lucide="phone"></i> (815) 482-1271</a>
+        <a href="#quote" class="footer-cta is-primary"><i data-lucide="file-pen-line"></i> Get a quote</a>
+      </div>
+
+      <ul class="mt-7 grid grid-cols-2 gap-2 max-w-md">
+        <li class="fbadge"><i data-lucide="shield-check"></i> BBB Member</li>
+        <li class="fbadge"><i data-lucide="badge-check"></i> Licensed</li>
+        <li class="fbadge"><i data-lucide="umbrella"></i> Insured</li>
+        <li class="fbadge"><i data-lucide="anchor"></i> Bonded</li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-3">
+      <p class="label !text-cream/60">Services</p>
+      <ul class="mt-3 space-y-2 text-cream/85">
+        <li><a href="#svc-kitchen" class="hover:text-ember">Kitchen Remodeling</a></li>
+        <li><a href="#svc-bath" class="hover:text-ember">Bathroom Remodeling</a></li>
+        <li><a href="#svc-basement" class="hover:text-ember">Basement Finishing</a></li>
+        <li><a href="#svc-roof" class="hover:text-ember">Roofing</a></li>
+        <li><a href="#svc-gutter" class="hover:text-ember">Gutters</a></li>
+        <li><a href="#svc-siding" class="hover:text-ember">Siding</a></li>
+        <li><a href="#svc-soffit" class="hover:text-ember">Soffit &amp; Fascia</a></li>
+        <li><a href="#svc-storm" class="hover:text-ember">Storm / Insurance</a></li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-2">
+      <p class="label !text-cream/60">Company</p>
+      <ul class="mt-3 space-y-2 text-cream/85">
+        <li><a href="#about" class="hover:text-ember">About</a></li>
+        <li><a href="#projects" class="hover:text-ember">Projects</a></li>
+        <li><a href="guide.html" class="hover:text-ember">Guide</a></li>
+        <li><a href="#faq" class="hover:text-ember">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-2">
+      <p class="label !text-cream/60">Office</p>
+      <address class="not-italic mt-3 text-cream/85 text-sm leading-relaxed">
+        445 Barbara Ct<br/>
+        Marengo, IL 60152<br/>
+        <a href="https://maps.google.com/?q=445+Barbara+Ct+Marengo+IL+60152" class="underline underline-offset-2 hover:text-ember">Map &amp; directions</a>
+      </address>
+      <p class="label !text-cream/60 mt-6">Hours</p>
+      <p class="mt-3 text-cream/85 text-sm">Mon–Fri 7:00a – 6:00p<br/>Sat 8:00a – 2:00p<br/>Sun closed (storms excepted)</p>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 mt-12 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs text-cream/60">
+    <p>© 1993–<span id="yr"></span> Tom Karsten Construction Inc. All rights reserved.</p>
+    <p>IL Roofing Lic. <span class="font-mono">#TODO-REPLACE</span> · Site rebuilt May 2026.</p>
+  </div>
+</section>
+
+<style>
+  .footer-cta { display: inline-flex; align-items: center; gap: 8px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(250,247,242,.18); color: #FAF7F2; font-weight: 500; }
+  .footer-cta i { color: #3F4F3F; width: 16px; height: 16px; }
+  .footer-cta:hover { background: rgba(250,247,242,.05); }
+  .footer-cta.is-primary { background: #3F4F3F; border-color: #3F4F3F; }
+  .footer-cta.is-primary i { color: #fff; }
+  .footer-cta.is-primary:hover { background: #2F3C30; }
+  .fbadge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 10px; background: rgba(250,247,242,.06); border: 1px solid rgba(250,247,242,.12); border-radius: 10px; font-size: 12px; color: #FAF7F2; }
+  .fbadge svg { width: 14px; height: 14px; color: #3F4F3F; }
+</style>
+
+</main>
+
+<!-- =============== MOBILE BOTTOM BAR =============== -->
+<div class="lg:hidden no-print fixed bottom-0 inset-x-0 z-30 bg-cream/95 backdrop-blur border-t border-line2 pb-safe">
+  <div class="grid grid-cols-3 divide-x divide-line2">
+    <a href="tel:+18154821271" class="flex flex-col items-center justify-center py-3 text-ink"><i data-lucide="phone" class="w-5 h-5 text-ember"></i><span class="text-xs font-medium mt-1">Call</span></a>
+    <a href="sms:+18154821271" class="flex flex-col items-center justify-center py-3 text-ink"><i data-lucide="message-circle" class="w-5 h-5 text-ember"></i><span class="text-xs font-medium mt-1">Text</span></a>
+    <a href="#quote" class="flex flex-col items-center justify-center py-3 bg-ember text-white"><i data-lucide="file-pen-line" class="w-5 h-5"></i><span class="text-xs font-semibold mt-1">Quote</span></a>
+  </div>
+</div>
+
+<!-- =============== AI CHAT WIDGET =============== -->
+<div id="chatLaunch" class="no-print fixed z-40 bottom-20 right-4 lg:bottom-6 lg:right-6">
+  <button id="chatBtn" aria-label="Open Karsten Helper chat" aria-controls="chatPanel" aria-expanded="false"
+    class="group inline-flex items-center gap-2 pl-3 pr-4 py-3 rounded-full bg-ink text-cream shadow-cardHi hover:bg-ink/90 pressable">
+    <span class="inline-grid place-items-center w-8 h-8 rounded-full bg-ember text-white">
+      <i data-lucide="message-square-text" class="w-4 h-4"></i>
+    </span>
+    <span class="text-sm font-semibold">Ask Karsten Helper</span>
+    <span class="hidden sm:inline-flex w-1.5 h-1.5 rounded-full bg-ok animate-pulse ml-1"></span>
+  </button>
+</div>
+
+<aside id="chatPanel" class="no-print hidden fixed z-50 inset-x-0 bottom-0 sm:inset-auto sm:right-4 sm:bottom-4 lg:right-6 lg:bottom-6 sm:w-[380px] sm:rounded-3xl bg-cream border border-line2 shadow-cardHi chat-in" role="dialog" aria-modal="false" aria-labelledby="chatTitle">
+  <header class="flex items-center gap-3 p-4 border-b border-line2 bg-ink text-cream sm:rounded-t-3xl">
+    <span class="inline-grid place-items-center w-9 h-9 rounded-full bg-ember">
+      <i data-lucide="message-square-text" class="w-4 h-4 text-white"></i>
+    </span>
+    <div class="flex-1">
+      <p id="chatTitle" class="font-display text-lg leading-tight">Karsten Helper</p>
+      <p class="text-xs text-cream/70 inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-ok animate-pulse"></span> Usually replies instantly</p>
+    </div>
+    <button id="chatClose" aria-label="Close chat" class="p-2 rounded-lg hover:bg-white/10"><i data-lucide="x" class="w-4 h-4"></i></button>
+  </header>
+  <div id="chatLog" class="h-[420px] sm:h-[440px] overflow-y-auto p-4 space-y-3" role="log" aria-live="polite" aria-relevant="additions"></div>
+  <div id="chatChips" class="px-4 pb-2 flex flex-wrap gap-2"></div>
+  <form id="chatForm" class="p-3 border-t border-line2 flex items-center gap-2 pb-safe">
+    <label class="sr-only" for="chatInput">Type your question</label>
+    <input id="chatInput" type="text" placeholder="Type your question…" autocomplete="off" class="flex-1 px-3 py-2.5 rounded-xl border border-line bg-paper focus:border-ember focus:outline-none focus:shadow-ring" />
+    <button type="submit" class="inline-grid place-items-center w-11 h-11 rounded-xl bg-ember text-white pressable" aria-label="Send">
+      <i data-lucide="arrow-up" class="w-4 h-4"></i>
+    </button>
+  </form>
+  <p class="px-4 pb-3 text-[11px] text-slate-500">This is a quick-answer assistant. For estimates we'll always send a human.</p>
+</aside>
+
+<!-- =============== SCRIPTS =============== -->
+<script>
+  // Force scroll to top on initial load (defeats layout-shift-after-Tailwind-loads jumps)
+  (function forceTop() {
+    const prev = document.documentElement.style.scrollBehavior;
+    document.documentElement.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    // After Tailwind / images settle, scroll back to top once more — unless URL has a hash
+    window.addEventListener('load', () => {
+      if (!location.hash) {
+        window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+      }
+      setTimeout(() => { document.documentElement.style.scrollBehavior = prev; }, 50);
+    });
+  })();
+
+  // === Icon init ===
+  lucide.createIcons();
+  const refreshIcons = () => lucide.createIcons();
+
+  // === Year ===
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // === Announcement bar dismiss ===
+  document.getElementById('announceClose')?.addEventListener('click', () => {
+    document.getElementById('announce')?.remove();
+  });
+
+  // === Mobile menu ===
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn?.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('hidden') === false;
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+  // === Count-up ===
+  const counts = document.querySelectorAll('[data-count]');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const countIO = new IntersectionObserver((entries) => {
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      const el = en.target;
+      const target = +el.dataset.count;
+      if (reduceMotion) { el.textContent = target.toLocaleString(); countIO.unobserve(el); return; }
+      const dur = 1400, start = performance.now();
+      const tick = (t) => {
+        const p = Math.min(1, (t - start) / dur);
+        el.textContent = Math.floor(p * target).toLocaleString();
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      countIO.unobserve(el);
+    });
+  }, { threshold: 0.4 });
+  counts.forEach(c => countIO.observe(c));
+
+  // === Before/After slider ===
+  const baBefore = document.getElementById('baBefore');
+  const baAfter = document.getElementById('baAfter');
+  const baStage = document.getElementById('baStage');
+  const baKnob = baStage.querySelector('.knob');
+  const baHandle = baStage.querySelector('.handle');
+  const baAfterWrap = baStage.querySelector('.after');
+  const BA = [
+    { before: 'https://images.unsplash.com/photo-1733431769311-f33ee6f83d15?auto=format&fit=crop&w=1600&q=70', after: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=1600&q=70' },
+    { before: 'https://images.unsplash.com/photo-1650315534102-3ca1e51d41c5?auto=format&fit=crop&w=1600&q=70', after: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1600&q=70' },
+    { before: 'home-roof-before.png', after: 'home.jpeg' },
+  ];
+  const setBA = (i) => {
+    baBefore.src = BA[i].before;
+    baAfter.src = BA[i].after;
+    document.querySelectorAll('.ba-tab').forEach((t, j) => t.setAttribute('aria-selected', String(j === i)));
+  };
+  setBA(0);
+  document.querySelectorAll('.ba-tab').forEach((t, i) => t.addEventListener('click', () => setBA(i)));
+
+  const setReveal = (pctRaw) => {
+    const pct = Math.max(0, Math.min(100, pctRaw));
+    baAfterWrap.style.clipPath = `inset(0 0 0 ${pct}%)`;
+    baHandle.style.left = pct + '%';
+    baKnob.setAttribute('aria-valuenow', String(Math.round(pct)));
+  };
+  let dragging = false;
+  const onPointer = (clientX) => {
+    const rect = baStage.getBoundingClientRect();
+    setReveal(((clientX - rect.left) / rect.width) * 100);
+  };
+  baStage.addEventListener('pointerdown', (e) => { dragging = true; baStage.setPointerCapture(e.pointerId); onPointer(e.clientX); });
+  baStage.addEventListener('pointermove', (e) => { if (dragging) onPointer(e.clientX); });
+  baStage.addEventListener('pointerup', () => dragging = false);
+  baKnob.addEventListener('keydown', (e) => {
+    const now = +baKnob.getAttribute('aria-valuenow');
+    if (e.key === 'ArrowLeft') { setReveal(now - 5); e.preventDefault(); }
+    if (e.key === 'ArrowRight') { setReveal(now + 5); e.preventDefault(); }
+    if (e.key === 'Home') { setReveal(0); e.preventDefault(); }
+    if (e.key === 'End') { setReveal(100); e.preventDefault(); }
+  });
+
+  // === Portfolio filter ===
+  const chipsEls = document.querySelectorAll('#projects .chip');
+  const cards = document.querySelectorAll('.p-card');
+  chipsEls.forEach(c => c.addEventListener('click', () => {
+    chipsEls.forEach(x => x.classList.remove('is-on'));
+    c.classList.add('is-on');
+    const cat = c.dataset.cat;
+    cards.forEach(card => {
+      card.classList.toggle('hide', !(cat === 'all' || card.dataset.cat === cat));
+    });
+  }));
+
+  // === Multi-step form ===
+  const form = document.getElementById('quoteForm');
+  const steps = form.querySelectorAll('.step');
+  const dots = form.querySelectorAll('.step-dot');
+  const nextBtn = document.getElementById('nextBtn');
+  const prevBtn = document.getElementById('prevBtn');
+  const errBox = document.getElementById('formErrors');
+  const doneBox = document.getElementById('formDone');
+  const navBox = document.getElementById('formNav');
+  let stepI = 0;
+
+  // Safe DOM helpers (no innerHTML with user-derived content)
+  const el = (tag, props = {}, ...children) => {
+    const node = document.createElement(tag);
+    Object.entries(props).forEach(([k, v]) => {
+      if (k === 'class') node.className = v;
+      else if (k === 'text') node.textContent = v;
+      else if (k.startsWith('on') && typeof v === 'function') node.addEventListener(k.slice(2).toLowerCase(), v);
+      else if (k === 'attrs') Object.entries(v).forEach(([ak, av]) => node.setAttribute(ak, av));
+      else node[k] = v;
+    });
+    children.flat().forEach(c => c && node.append(c));
+    return node;
+  };
+
+  const setNextLabel = (i) => {
+    nextBtn.textContent = '';
+    if (i === steps.length - 1) {
+      nextBtn.append(document.createTextNode('Send my request '));
+      const icon = document.createElement('i'); icon.setAttribute('data-lucide', 'send'); icon.className = 'w-4 h-4'; nextBtn.append(icon);
+    } else {
+      nextBtn.append(document.createTextNode('Continue '));
+      const icon = document.createElement('i'); icon.setAttribute('data-lucide', 'arrow-right'); icon.className = 'w-4 h-4'; nextBtn.append(icon);
+    }
+    refreshIcons();
+  };
+
+  const showStep = (i, opts = {}) => {
+    steps.forEach((s, j) => s.classList.toggle('hidden', j !== i));
+    dots.forEach((d, j) => {
+      d.classList.toggle('is-on', j === i);
+      d.classList.toggle('is-done', j < i);
+    });
+    prevBtn.classList.toggle('invisible', i === 0);
+    setNextLabel(i);
+    errBox.classList.add('hidden');
+    // Only autofocus when user explicitly navigates — never on initial page load
+    // (focus() scrolls below-fold elements into view, which was making the page open mid-scroll)
+    if (opts.autofocus) {
+      const focusable = steps[i].querySelector('input, select, textarea, button');
+      setTimeout(() => focusable?.focus({ preventScroll: true }), 60);
+    }
+  };
+
+  const validateStep = (i) => {
+    const errors = [];
+    const fields = steps[i].querySelectorAll('[required]');
+    fields.forEach(f => {
+      const wrap = f.closest('.field');
+      wrap?.classList.remove('has-error');
+      wrap?.querySelector('.err')?.remove();
+      const labelText = wrap?.querySelector('span')?.textContent?.trim() || f.name;
+      if (!f.value.trim() || (f.pattern && !new RegExp('^' + f.pattern + '$').test(f.value))) {
+        errors.push(labelText + ' is required.');
+        wrap?.classList.add('has-error');
+        const e = document.createElement('small'); e.className = 'err'; e.textContent = 'Please complete this field.';
+        wrap?.appendChild(e);
+      }
+      if (f.type === 'email' && f.value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.value)) {
+        errors.push('Email looks off.');
+        wrap?.classList.add('has-error');
+      }
+    });
+    if (i === 0) {
+      const any = steps[0].querySelectorAll('input[type="checkbox"]:checked').length;
+      if (!any) errors.push('Pick at least one service.');
+    }
+    if (errors.length) {
+      // Build error summary with safe DOM methods (no innerHTML)
+      errBox.textContent = '';
+      errBox.classList.remove('hidden');
+      const head = document.createElement('b'); head.textContent = 'Almost there:'; errBox.append(head);
+      const ul = document.createElement('ul'); ul.className = 'list-disc pl-5 mt-1';
+      errors.forEach(e => { const li = document.createElement('li'); li.textContent = e; ul.append(li); });
+      errBox.append(ul);
+      steps[i].querySelector('.has-error input, .has-error select, .has-error textarea')?.focus({ preventScroll: true });
+      return false;
+    }
+    return true;
+  };
+
+  form.addEventListener('blur', (e) => {
+    if (!e.target.matches('input, select, textarea')) return;
+    const wrap = e.target.closest('.field');
+    if (!wrap) return;
+    if (e.target.required && !e.target.value.trim()) {
+      wrap.classList.add('has-error');
+    } else {
+      wrap.classList.remove('has-error');
+      wrap.querySelector('.err')?.remove();
+    }
+  }, true);
+
+  nextBtn.addEventListener('click', () => {
+    if (!validateStep(stepI)) return;
+    if (stepI < steps.length - 1) { stepI++; showStep(stepI, { autofocus: true }); return; }
+    const data = new FormData(form);
+    const services = data.getAll('service').join(', ');
+    const lines = [
+      'Service: ' + services,
+      'Zip: ' + (data.get('zip') || ''),
+      'Year built: ' + (data.get('year') || ''),
+      'Budget: ' + (data.get('budget') || ''),
+      'Timing: ' + (data.get('timing') || ''),
+      'Name: ' + (data.get('name') || ''),
+      'Phone: ' + (data.get('phone') || ''),
+      'Email: ' + (data.get('email') || ''),
+      'Preferred: ' + (data.get('prefer') || ''),
+      'Notes: ' + (data.get('notes') || ''),
+    ].join('\n');
+    const subject = 'New quote request — ' + services;
+    // TODO: replace with a real backend (Formspree, serverless, etc.)
+    window.location.href = 'mailto:tom@karstenconstruction.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines);
+    steps.forEach(s => s.classList.add('hidden'));
+    navBox.classList.add('hidden');
+    doneBox.classList.remove('hidden');
+    refreshIcons();
+  });
+  prevBtn.addEventListener('click', () => { if (stepI > 0) { stepI--; showStep(stepI, { autofocus: true }); } });
+  showStep(0); // no autofocus on initial page load
+
+  // === Scroll-spy ===
+  const navLinks = document.querySelectorAll('header nav a[href^="#"]');
+  const sections = ['#services','#projects','#about','#contact'].map(id => document.querySelector(id)).filter(Boolean);
+  const spyIO = new IntersectionObserver((entries) => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        navLinks.forEach(l => l.classList.toggle('text-ember', l.getAttribute('href') === '#' + en.target.id));
+      }
+    });
+  }, { threshold: 0.4 });
+  sections.forEach(s => spyIO.observe(s));
+
+  // === Chat widget (XSS-safe: textContent + DOM construction; never innerHTML with user input) ===
+  const chatBtn = document.getElementById('chatBtn');
+  const chatPanel = document.getElementById('chatPanel');
+  const chatClose = document.getElementById('chatClose');
+  const chatForm = document.getElementById('chatForm');
+  const chatInput = document.getElementById('chatInput');
+  const chatLog = document.getElementById('chatLog');
+  const chatChips = document.getElementById('chatChips');
+
+  const KNOWLEDGE = {
+    phone: '(815) 482-1271',
+    hours: 'Mon–Fri 7:00a–6:00p · Sat 8:00a–2:00p · Sun closed (storm emergencies excepted)',
+    address: '445 Barbara Ct, Marengo, IL 60152',
+    counties: 'McHenry, Lake, and northwest Cook counties',
+    cities: 'Woodstock, Crystal Lake, McHenry, Marengo, Harvard, Huntley, Algonquin, Cary, Lake in the Hills, Wauconda, Grayslake, Libertyville, Lake Zurich, Mundelein, Vernon Hills, Antioch, Round Lake, Barrington, Palatine, Arlington Heights, Inverness, Schaumburg, Hoffman Estates, South Barrington',
+    services: 'Kitchen remodeling, bathroom remodeling, basement finishing, roofing, gutters, siding, soffit & fascia, and storm/insurance claim work',
+    insurance: 'Yes — we are insurance claim specialists. We meet your adjuster on the roof, document damage with photos, and submit a written scope. No extra charge.',
+    warranty: '5-year workmanship on remodeling, 10-year on roofing — plus the manufacturer warranty on materials (often 25–50 years on shingles).',
+    financing: 'Yes, we partner with third-party home-improvement lenders. Options include 6/12/18-month same-as-cash and longer-term installment plans for qualifying projects.',
+    estimate: 'All estimates are free, in writing, and itemized. For remodels we usually come measure within 2–4 business days; storms and leaks we prioritize same/next day.',
+    founded: '1993 — thirty-plus years building in McHenry County.',
+    credentials: 'Licensed, insured, bonded, and a BBB member since 1993.',
+  };
+
+  const INTENTS = [
+    { k: ['hour','open','close','when','sunday','saturday'], r: () => "We're open " + KNOWLEDGE.hours + '.' },
+    { k: ['phone','call','number','contact'], r: () => 'You can reach us at ' + KNOWLEDGE.phone + '. Want me to open the call?' },
+    { k: ['address','where','located','shop','office','location'], r: () => 'Our shop is at ' + KNOWLEDGE.address + ' — we dispatch from there across ' + KNOWLEDGE.counties + '.' },
+    { k: ['area','serve','service area','county','zip','town','city','woodstock','crystal lake','barrington'], r: () => 'We cover ' + KNOWLEDGE.counties + '. Specifically: ' + KNOWLEDGE.cities + '. What town are you in?' },
+    { k: ['storm','hail','wind','insurance','claim','adjuster'], r: () => KNOWLEDGE.insurance },
+    { k: ['warranty','guarantee'], r: () => KNOWLEDGE.warranty },
+    { k: ['financing','payment','finance','loan','monthly'], r: () => KNOWLEDGE.financing },
+    { k: ['quote','estimate','price','cost','bid'], r: () => KNOWLEDGE.estimate + ' Want to start the form?' },
+    { k: ['kitchen'], r: () => "We do full kitchen remodels — cabinets, counters, tile, electrical, plumbing. Typical build is 4–5 weeks on-site (plus cabinet lead time). Our Guide has a full week-by-week timeline (guide.html#guide-kitchen), or hit Get a Quote and we'll come measure." },
+    { k: ['bath'], r: () => 'Bathrooms — walk-in showers, soaking tubs, custom tile, full vanities. Usually 2–3 weeks on-site for a full remodel.' },
+    { k: ['guide','blog','article','tip','diy','learn','read'], r: () => "We've got honest, no-fluff guides on roofing, kitchen remodels, gutters and seasonal home care — over at guide.html. Anything specific I can dig up?" },
+    { k: ['basement'], r: () => 'Basement finishing — egress windows, framing, electrical, drywall and finish. Typically 4–6 weeks.' },
+    { k: ['roof'], r: () => "Roofing — asphalt shingle and metal, tear-offs, decking, ventilation. Most homes are a 1–2 day job. We're GAF/CertainTeed/Owens Corning installers." },
+    { k: ['gutter','downspout'], r: () => 'Seamless 5" and 6" gutters and downspouts, leaf guards available. We replace fascia at the same time when needed.' },
+    { k: ['sid'], r: () => 'Siding — vinyl, James Hardie fiber-cement, LP SmartSide. Full wraps and color-matched repairs.' },
+    { k: ['soffit','fascia'], r: () => 'Aluminum soffit and fascia — vented options to keep your attic temperature in check.' },
+    { k: ['license','bond','insur','credential','bbb'], r: () => KNOWLEDGE.credentials },
+    { k: ['service'], r: () => 'We do: ' + KNOWLEDGE.services + '. What are you thinking about?' },
+    { k: ['human','person','someone','rep','talk'], r: () => 'Sure — easiest is to call ' + KNOWLEDGE.phone + " (Tom or our office picks up) or fill out the quote form and we'll call you back today." },
+  ];
+
+  const CHIPS = [
+    { label: 'Get a quote', q: 'I want a quote' },
+    { label: 'Service areas', q: 'What areas do you serve?' },
+    { label: 'Storm / insurance claim', q: 'Storm damage' },
+    { label: 'Hours & contact', q: 'What are your hours?' },
+    { label: 'Talk to a human', q: 'Talk to a human' },
+  ];
+
+  // In-memory message history (used both for persistence and for re-rendering safely)
+  let history = [];
+
+  const renderMessage = (msg) => {
+    // msg: { who: 'me' | 'bot', text: string }
+    const row = document.createElement('div');
+    row.className = msg.who === 'me' ? 'flex justify-end' : 'flex justify-start';
+    const bubble = document.createElement('div');
+    bubble.className = (msg.who === 'me'
+      ? 'bg-ink text-cream'
+      : 'bg-paper border border-line2 text-fg') +
+      ' max-w-[85%] px-3.5 py-2.5 rounded-2xl text-sm leading-snug whitespace-pre-wrap';
+    bubble.textContent = msg.text; // SAFE: textContent prevents XSS
+    row.append(bubble);
+    chatLog.append(row);
+    chatLog.scrollTop = chatLog.scrollHeight;
+  };
+
+  const persist = () => {
+    try { localStorage.setItem('karsten_chat_v2', JSON.stringify(history)); } catch (e) {}
+  };
+  const restore = () => {
+    try {
+      const raw = localStorage.getItem('karsten_chat_v2');
+      if (!raw) return false;
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return false;
+      // Filter to expected shape only
+      history = parsed.filter(m => m && (m.who === 'me' || m.who === 'bot') && typeof m.text === 'string');
+      history.forEach(renderMessage);
+      return history.length > 0;
+    } catch (e) { return false; }
+  };
+
+  const addMsg = (who, text) => {
+    const msg = { who, text: String(text) };
+    history.push(msg);
+    renderMessage(msg);
+    persist();
+  };
+
+  const renderChips = () => {
+    chatChips.textContent = '';
+    CHIPS.forEach(c => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip';
+      b.textContent = c.label;
+      b.addEventListener('click', () => { chatChips.textContent = ''; respond(c.q); });
+      chatChips.append(b);
+    });
+  };
+
+  const intentMatch = (text) => {
+    const t = text.toLowerCase();
+    for (const I of INTENTS) if (I.k.some(k => t.includes(k))) return I.r();
+    // === PRODUCTION SWAP-IN ===
+    // Replace this fallback with a fetch to your LLM endpoint, e.g.:
+    //   const res = await fetch('/api/chat', { method: 'POST',
+    //     body: JSON.stringify({ messages: [{role:'system', content: systemPromptFrom(KNOWLEDGE)}, ...history, {role:'user', content: text}] }) });
+    //   const { reply } = await res.json();
+    //   return reply;
+    // Recommended: Anthropic Claude (claude-sonnet-4-6). Pass KNOWLEDGE as a system prompt
+    // and stream the response. Always render the reply with textContent (see renderMessage)
+    // to preserve XSS-safety even with model output.
+    return "Good question — I'd want a person on that one. Easiest is to call " + KNOWLEDGE.phone + " or fill out the quote form and we'll get back to you today.";
+  };
+
+  const respond = (text) => {
+    addMsg('me', text);
+    setTimeout(() => addMsg('bot', intentMatch(text)), 220);
+  };
+
+  let lastFocus = null;
+  const openChat = () => {
+    chatPanel.classList.remove('hidden');
+    chatBtn.setAttribute('aria-expanded', 'true');
+    lastFocus = document.activeElement;
+    setTimeout(() => chatInput.focus({ preventScroll: true }), 80);
+  };
+  const closeChat = () => {
+    chatPanel.classList.add('hidden');
+    chatBtn.setAttribute('aria-expanded', 'false');
+    lastFocus?.focus({ preventScroll: true });
+  };
+  chatBtn.addEventListener('click', () => chatPanel.classList.contains('hidden') ? openChat() : closeChat());
+  chatClose.addEventListener('click', closeChat);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !chatPanel.classList.contains('hidden')) closeChat();
+  });
+
+  chatForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const v = chatInput.value.trim();
+    if (!v) return;
+    chatInput.value = '';
+    respond(v);
+  });
+
+  // Seed conversation
+  if (!restore()) {
+    addMsg('bot', "Hey — I'm the Karsten Helper. I can answer service-area, pricing, scheduling and storm-claim questions, or hand you off to a human. What's going on with your house?");
+    renderChips();
+  }
+
+  // Refresh icons after any DOM injection above
+  refreshIcons();
+</script>
+
+</body>
+</html>
